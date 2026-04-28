@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+bin/
+cmake-build-*/
+*.o
+*.a
+*.obj
+*.so
+*.dylib
+*.exe
+*.out
+
+# Project binaries (Kayles assignment)
+kayles-game/kayles_client
+kayles-game/kayles_server
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python (used by tests)
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log
